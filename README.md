@@ -26,7 +26,7 @@ Data source: public job search of the Bundesagentur für Arbeit (German Federal 
 7. Start the dashboard: streamlit run src/app.py
 
 ## Project status
-   Working prototype with real data and an interactive Streamlit dashboard. Next steps: skill extraction from job descriptions and deployment of the dashboard.
+   Working prototype with real data and an interactive Streamlit dashboard.  Demo: run the dashboard locally with `streamlit run src/app.py`.
 
 ## Try skill extraction separately
 
