@@ -30,11 +30,18 @@ Data source: public job search of the Bundesagentur für Arbeit (German Federal 
 
 ## Try skill extraction separately
 
+Run `python src/skills.py --ba --title "Data Scientist" --ba-limit 10` for free
+German skill counts. This searches the public Bundesagentur service used by
+`src/collect.py` and reads up to ten current postings one second apart.
+No account or personal key is required. Set `--ba-limit` from 1 to 50.
+The output shows how many postings had readable descriptions. Counts cover only the
+readable subset and do not change the dashboard or saved data.
+
 Run `python src/skills.py --title "Data Scientist"` to try the daily US sample
 from The [Jobs API](https://thejobsapi.com/) without a key. The sample can have
 no matches. It is for testing the extractor, not measuring German hiring.
 
-For Germany, set `THEJOBSAPI_KEY` in your environment and add `--germany`.
+For a separate German search through The [Jobs API](https://thejobsapi.com), set `THEJOBSAPI_KEY` in your environment and add `--germany`.
 This requires German coverage and uses account credits for one page of up to
 100 matches. Each skill counts once per posting with a description, even if
 mentioned several times. A mention does not imply a requirement. The script
