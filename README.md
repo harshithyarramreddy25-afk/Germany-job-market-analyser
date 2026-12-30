@@ -41,7 +41,7 @@ Run `python src/skills.py --title "Data Scientist"` to try the daily US sample
 from The [Jobs API](https://thejobsapi.com/) without a key. The sample can have
 no matches. It is for testing the extractor, not measuring German hiring.
 
-For a separate German search through The Jobs API, set `THEJOBSAPI_KEY` in your environment and add `--germany`.
+For a separate German search through The [Jobs API](https://thejobsapi.com), set `THEJOBSAPI_KEY` in your environment and add `--germany`.
 This requires German coverage and uses account credits for one page of up to
 100 matches. Each skill counts once per posting with a description, even if
 mentioned several times. A mention does not imply a requirement. The script
